@@ -1,9 +1,12 @@
 # Hi there, I'm Isaac! 👋
 
-Quant developer at T. Rowe Price building our research platform and quant signal
-engine, and optimising quant models. Focused on Python, distributed systems, and
-making things fast. Graduated top of my cohort with the best dissertation at the
-University of Exeter in BSc Computer Science.
+Software engineer at Google focused on applied AI. Previously a fixed income
+quant developer at T. Rowe Price, where I built production quant models, signal
+platforms, and data-intensive research systems.
+
+Most of my day-to-day coding is in Python, with recent C++ systems work. I'm
+interested in distributed systems, performance engineering, and systems
+programming.
 
 ## Experience
 
@@ -12,10 +15,16 @@ University of Exeter in BSc Computer Science.
     <th>Company</th>
     <th>Role</th>
     <th>Tenure</th>
+  </tr>
+  <tr>
+    <td>Google</td>
+    <td>Software Engineer</td>
+    <td>June 2026 – Present</td>
+  </tr>
   <tr>
     <td>T. Rowe Price</td>
     <td>Quant Developer – Fixed Income</td>
-    <td>September 2023 – Present</td>
+    <td>September 2023 – June 2026</td>
   </tr>
   <tr>
     <td>T. Rowe Price</td>
@@ -31,18 +40,11 @@ University of Exeter in BSc Computer Science.
 
 Feel free to message me on [LinkedIn](https://www.linkedin.com/in/isaaccheng9)!
 
-## Awards and Skills
+## Skills and Awards
 
 <table>
   <tr>
-    <th>Awards</th>
-    </p>
-    <td>Keyloop Dealer Tech Hackathon 2022 – University Round Winner
-    (£1,000 Prize) and International Finalist</td>
-  </tr>
-  <tr>
     <th>Languages</th>
-    </p>
     <td>Python, C++, SQL</td>
   </tr>
   <tr>
@@ -50,10 +52,16 @@ Feel free to message me on [LinkedIn](https://www.linkedin.com/in/isaaccheng9)!
     <td>pandas, Polars, DuckDB, NumPy, Airflow, FastAPI, gRPC, Protobuf, Streamlit, pytest,
     GoogleTest, PostgreSQL, Kafka, PyQt
   </td>
+  </tr>
   <tr>
     <th>Tools</th>
     <td>Git, Linux, AWS (S3, MWAA, ECS, Lambda, SNS, CloudWatch), Docker,
     Kubernetes, CMake, Qt, Splunk, Grafana
   </td>
+  </tr>
+  <tr>
+    <th>Awards</th>
+    <td>Keyloop Dealer Tech Hackathon 2022 – University Round Winner
+    (£1,000 Prize) and International Finalist</td>
   </tr>
 </table>
