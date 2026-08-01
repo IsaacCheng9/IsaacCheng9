@@ -4,9 +4,9 @@ Software engineer at Google focused on applied AI. Previously a fixed income
 quant developer at T. Rowe Price, where I built production quant models, signal
 platforms, and data-intensive research systems.
 
-Most of my day-to-day coding is in Python, with recent C++ systems work. I'm
-interested in distributed systems, performance engineering, and systems
-programming.
+Most of my day-to-day coding is in Python, with some Go, and recent C++ systems
+work. I'm interested in distributed systems, performance engineering, and
+systems programming.
 
 ## Experience
 
@@ -45,7 +45,7 @@ Feel free to message me on [LinkedIn](https://www.linkedin.com/in/isaaccheng9)!
 <table>
   <tr>
     <th>Languages</th>
-    <td>Python, C++, SQL</td>
+    <td>Python, C++, Go, SQL</td>
   </tr>
   <tr>
     <th>Technologies</th>
