@@ -1,12 +1,12 @@
 # Hi there, I'm Isaac! 👋
 
-Software engineer at Google focused on applied AI. Previously a fixed income
-quant developer at T. Rowe Price, where I built production quant models, signal
-platforms, and data-intensive research systems.
+Software engineer at Google focused on applied AI and evals. Previously a fixed
+income quant developer at T. Rowe Price, where I built production quant models,
+signal platforms, and data-intensive research systems.
 
 Most of my day-to-day coding is in Python, with some Go, and recent C++ systems
-work. I'm interested in distributed systems, performance engineering, and
-systems programming.
+work. I'm interested in applied AI systems, distributed systems, performance
+engineering, and systems programming.
 
 ## Experience
 
@@ -18,7 +18,7 @@ systems programming.
   </tr>
   <tr>
     <td>Google</td>
-    <td>Software Engineer</td>
+    <td>Software Engineer – Applied AI</td>
     <td>June 2026 – Present</td>
   </tr>
   <tr>
@@ -40,7 +40,7 @@ systems programming.
 
 Feel free to message me on [LinkedIn](https://www.linkedin.com/in/isaaccheng9)!
 
-## Skills and Awards
+## Skills
 
 <table>
   <tr>
@@ -49,19 +49,14 @@ Feel free to message me on [LinkedIn](https://www.linkedin.com/in/isaaccheng9)!
   </tr>
   <tr>
     <th>Technologies</th>
-    <td>pandas, Polars, DuckDB, NumPy, Airflow, FastAPI, gRPC, Protobuf, Streamlit, pytest,
-    GoogleTest, PostgreSQL, Kafka, PyQt
+    <td>pandas, Polars, DuckDB, NumPy, Airflow, FastAPI, gRPC, Protobuf, pytest,
+    GoogleTest, PostgreSQL, Redis, Kafka
   </td>
   </tr>
   <tr>
     <th>Tools</th>
     <td>Git, Linux, AWS (S3, MWAA, ECS, Lambda, SNS, CloudWatch), Docker,
-    Kubernetes, CMake, Qt, Splunk, Grafana
+    Kubernetes, CMake, Splunk, Grafana
   </td>
-  </tr>
-  <tr>
-    <th>Awards</th>
-    <td>Keyloop Dealer Tech Hackathon 2022 – University Round Winner
-    (£1,000 Prize) and International Finalist</td>
   </tr>
 </table>
