@@ -4,9 +4,6 @@ Software engineer at Google focused on applied AI and evals. Previously a fixed
 income quant developer at T. Rowe Price, where I built production quant models,
 signal platforms, and data-intensive research systems.
 
-I'm interested in applied AI systems, distributed systems, performance
-engineering, and systems programming.
-
 ## Experience
 
 <table>
