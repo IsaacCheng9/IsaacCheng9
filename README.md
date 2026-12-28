@@ -55,8 +55,8 @@ Feel free to message me on [LinkedIn](https://www.linkedin.com/in/isaaccheng9)!
   </tr>
   <tr>
     <th>Tools</th>
-    <td>Git, Linux, AWS (S3, MWAA, ECS, Lambda, SNS, CloudWatch), Docker,
-    Kubernetes, CMake, Splunk, Grafana
+    <td>Git, Linux, AWS (S3, ECS, Lambda), Docker, Kubernetes, CMake, Splunk,
+    Grafana
   </td>
   </tr>
 </table>
